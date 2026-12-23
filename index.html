@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SayTheQuote – Say the job, send the quote</title>
 <meta property="og:title" content="SayTheQuote – Say the job, send the quote">
-<meta property="og:description" content="Describe the job out loud, get an itemized quote from your own prices in about a minute. Launching January 25.">
+<meta property="og:description" content="Say the job, send an itemized quote from your own prices in about a minute. If the customer goes quiet, it follows up for you. Launching January 25.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23e8590c%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2256%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22%3EQ%3C/text%3E%3C/svg%3E">
-<meta name="description" content="For plumbers, painters, handymen and HVAC pros: describe the job out loud and get a clean, itemized quote from your own prices in about a minute.">
+<meta name="description" content="For plumbers, painters, handymen and HVAC pros: describe the job out loud, send a clean itemized quote from your own prices, and let it follow up until the customer answers.">
 <style>
   :root{
     --ink:#1b1f24; --muted:#5b6470; --line:#e4e7eb; --bg:#ffffff; --soft:#f5f6f4;
@@ -42,6 +42,12 @@
   .line{display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px dashed var(--line)}
   .total{display:flex;justify-content:space-between;font-weight:800;padding-top:10px;font-size:15px}
   .accept{margin-top:14px;text-align:center;background:var(--ok);color:#fff;border-radius:8px;padding:10px;font-weight:700;font-size:14px}
+  .fu{margin-top:10px;font-size:12px;color:var(--muted);background:var(--soft);border-radius:8px;padding:8px 10px}
+  .cmp{width:100%;border-collapse:collapse;font-size:15px}
+  .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+  .cmp th{font-size:13px;color:var(--muted);font-weight:700}
+  .cmp td.us{background:#fff7f1;font-weight:600}
+  .cmp-wrap{overflow-x:auto}
   .mock-note{font-size:11px;color:var(--muted);text-align:center;margin-top:8px}
   section{padding:56px 0;border-top:1px solid var(--line)}
   h2{font-size:30px;letter-spacing:-.5px;margin:0 0 10px}
@@ -87,8 +93,8 @@
   <div class="hero">
     <div>
       <span class="eyebrow">Launching January 25 · for plumbers, painters, handymen &amp; HVAC</span>
-      <h1>Say the job out loud.<br>Send the quote in a minute.</h1>
-      <p class="lead">Describe the job like you'd tell a buddy. SayTheQuote turns it into a clean, itemized quote using <strong>your own prices</strong>. Your customer taps “Accept” from a text link.</p>
+      <h1>Say the job. Send the quote.<br>It chases the “yes” for you.</h1>
+      <p class="lead">Describe the job like you'd tell a buddy. SayTheQuote turns it into a clean, itemized quote using <strong>your own prices, never AI guesses</strong>. Your customer accepts and pays from one link, and if they go quiet, <strong>it follows up for you</strong>.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
         <a class="btn btn-ghost" href="#how">See how it works</a>
@@ -107,6 +113,7 @@
         <div class="line"><span>Haul-away / disposal</span><span>$25.00</span></div>
         <div class="total"><span>Total</span><span>$269.00</span></div>
         <div class="accept">Customer: Accept quote</div>
+        <div class="fu">↻ No answer yet? Friendly follow-up goes out on day 2, 5 and 10.</div>
       </div>
       <p class="mock-note">Illustration – example prices. You set your own.</p>
     </div>
@@ -123,7 +130,7 @@
       <li>Paying $30–$80/month for software you use 10% of</li>
       <li>Retyping the same line items and prices every time</li>
       <li>Chasing customers who said “yes” but never paid</li>
-      <li>Quotes that look less professional than the work you do</li>
+      <li>Quotes that go quiet, because there was no time to follow up</li>
     </ul>
   </div>
 </section>
@@ -135,8 +142,26 @@
     <div class="grid3">
       <div class="card"><div class="num">1</div><h3>Say it</h3><p>Talk or type the job from the truck. It builds line items from <em>your</em> saved prices and labor rate. You check and edit before anything is sent.</p></div>
       <div class="card"><div class="num">2</div><h3>Send it</h3><p>A branded quote link and PDF you share by text, WhatsApp or email. Your customer taps “Accept”, with no app or login for them.</p></div>
-      <div class="card"><div class="num">3</div><h3>Get paid</h3><p>An accepted quote becomes an invoice with your payment link. Friendly reminders go out automatically at day 3 and day 7.</p></div>
+      <div class="card"><div class="num">3</div><h3>Follow up &amp; get paid</h3><p>No answer? It sends a polite follow-up on day 2, 5 and 10 and tells you who went quiet. Once accepted, the quote becomes an invoice with your payment link, with reminders on day 3 and day 7.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2>Why not a big field-service app?</h2>
+    <p class="sub">Those are built for crews with dispatchers. SayTheQuote is built for the owner who quotes from the truck.</p>
+    <div class="cmp-wrap">
+    <table class="cmp">
+      <tr><th></th><th>Big field-service suites</th><th>Basic invoice apps</th><th>SayTheQuote</th></tr>
+      <tr><td>Quote by voice, from your own price list</td><td>Typing, or extra cost</td><td>Typing</td><td class="us">Yes. AI never invents a price</td></tr>
+      <tr><td>Automatic follow-up on quotes that go quiet</td><td>Often on higher plans only</td><td>Usually no</td><td class="us">Included (by email at launch)</td></tr>
+      <tr><td>Customer accepts and pays from one link</td><td>Yes</td><td>Sometimes</td><td class="us">Yes</td></tr>
+      <tr><td>Built for 1–3 person shops</td><td>Lots of features you won't use</td><td>Yes</td><td class="us">Yes</td></tr>
+      <tr><td>Price for one person</td><td>Often $50–$150+/month</td><td>$10–$45/month</td><td class="us">$29/month flat ($19 for founders)</td></tr>
+    </table>
+    </div>
+    <p class="fine">Typical ranges from public pricing pages, December 2026. Features differ by product and plan.</p>
   </div>
 </section>
 
@@ -150,6 +175,7 @@
         <div class="amt">$19<small>/month</small></div>
         <ul>
           <li>Locked in for as long as you stay</li>
+          <li>Unlimited quotes, follow-ups &amp; invoices</li>
           <li>Reserve now for $1 (refundable)</li>
           <li>Direct line to the founder for feature requests</li>
         </ul>
@@ -161,7 +187,8 @@
         <ul>
           <li>or $249/year</li>
           <li>7-day free trial</li>
-          <li>Unlimited quotes &amp; invoices</li>
+          <li>Unlimited quotes, follow-ups &amp; invoices</li>
+          <li>No per-user fees, no AI credits</li>
         </ul>
       </div>
     </div>
@@ -174,6 +201,8 @@
     <details><summary>Is it live yet?</summary><p>Not yet. SayTheQuote launches on January 25. Founder members get access first, a few days before launch.</p></details>
     <details><summary>What does the $1 do?</summary><p>It reserves one of 50 founder spots at $19/month for as long as you stay subscribed. It's fully refunded on request any time before your first monthly payment, and you're never charged the monthly price unless you choose to start after trying it.</p></details>
     <details><summary>Will the AI make up prices?</summary><p>No. It only uses the items and rates you've saved, and you review every quote before it's sent.</p></details>
+    <details><summary>How do the follow-ups work?</summary><p>If a customer hasn't accepted a quote, SayTheQuote sends a short, polite reminder by email on day 2, 5 and 10, and shows you who went quiet. You can turn it off for any quote. Text-message follow-ups are planned after launch.</p></details>
+    <details><summary>I already use Jobber or Joist. Why switch?</summary><p>If it's working for you, don't. SayTheQuote is for owners who want quoting by voice from their own prices plus automatic follow-ups, without paying for a full field-service suite.</p></details>
     <details><summary>Does my customer need an app?</summary><p>No. They get a link, see the quote, and tap Accept.</p></details>
     <details><summary>Who's behind this?</summary><p>An independent software developer building this for small trade businesses. Reply to any of our emails and a real person answers: <a href="mailto:afjal@kuviolabs.com">afjal@kuviolabs.com</a>.</p></details>
   </div>
