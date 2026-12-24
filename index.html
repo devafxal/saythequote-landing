@@ -3,18 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SayTheQuote – Say the job, send the quote</title>
-<meta property="og:title" content="SayTheQuote – Say the job, send the quote">
-<meta property="og:description" content="Say the job, send an itemized quote from your own prices in about a minute. If the customer goes quiet, it follows up for you. Launching January 25.">
+<title>SayTheQuote – Your Prices, Automatic Quote Follow-Ups</title>
+<link rel="canonical" href="https://saythequote.kuviolabs.com/">
+<meta property="og:title" content="SayTheQuote – Your Prices, Automatic Quote Follow-Ups">
+<meta property="og:site_name" content="SayTheQuote">
+<meta property="og:description" content="Itemized quotes from your own prices, then email follow-ups on days 2, 5 and 10 if the customer goes quiet. Launching January 25.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saythequote.kuviolabs.com/">
 <meta property="og:image" content="https://saythequote.kuviolabs.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SayTheQuote: quote from the truck, it chases the yes. Example itemized quote with an Accept button. Launching Jan 25.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://saythequote.kuviolabs.com/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23e8590c%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2256%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22%3EQ%3C/text%3E%3C/svg%3E">
-<meta name="description" content="For plumbers, painters, handymen and HVAC pros: describe the job out loud, send a clean itemized quote from your own prices, and let it follow up until the customer answers.">
+<meta name="description" content="Quote app for plumbers, painters and handymen: itemized quotes from your own prices, email follow-ups on days 2, 5 and 10. Launching January 25.">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://kuviolabs.com/#organization",
+   "name": "Kuvio Labs",
+   "url": "https://kuviolabs.com/",
+   "email": "afjal@kuviolabs.com",
+   "founder": {
+    "@type": "Person",
+    "name": "Mohd Afjal"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://saythequote.kuviolabs.com/#app",
+   "name": "SayTheQuote",
+   "url": "https://saythequote.kuviolabs.com/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "description": "Quote builder for solo and small US trade businesses, launching January 25, 2027. Builds itemized quotes from your own saved prices and follows up by email on days 2, 5 and 10.",
+   "image": "https://saythequote.kuviolabs.com/og-image.png",
+   "publisher": {
+    "@id": "https://kuviolabs.com/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://saythequote.kuviolabs.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it live yet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. SayTheQuote launches on January 25. Founder members get access first, a few days before launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the $1 do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It reserves one of 50 founder spots at $19/month for as long as you stay subscribed. It's fully refunded on request any time before your first monthly payment, and you're never charged the monthly price unless you choose to start after trying it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will the AI make up prices?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It only uses the items and rates you've saved, and you review every quote before it's sent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do the follow-ups work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If a customer hasn't accepted a quote, SayTheQuote sends a short, polite reminder by email on day 2, 5 and 10, and shows you who went quiet. You can turn it off for any quote. Text-message follow-ups are planned after launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I already use Jobber or Joist. Why switch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If it's working for you, don't. SayTheQuote is for owners who want quoting by voice from their own prices plus automatic follow-ups, without paying for a full field-service suite."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does my customer need an app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. They get a link, see the quote, and tap Accept."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who's behind this?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An independent software developer building this for small trade businesses. Reply to any of our emails and a real person answers: afjal@kuviolabs.com."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
   :root{
     --ink:#1b1f24; --muted:#5b6470; --line:#e4e7eb; --bg:#ffffff; --soft:#f5f6f4;
@@ -90,6 +186,7 @@
     .cmp td.us{background:#fff7f1;border-radius:8px;padding:8px 10px;margin-top:6px}
   }
   .nav-cta{background:var(--brand);color:#fff!important;padding:8px 14px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none}
+  .paynote{font-size:13px;color:var(--muted);margin:8px 0 0}
   .trust{font-size:13px;color:var(--muted);margin-top:10px}
   .benefit{font-weight:700;color:var(--ink);font-size:19px;margin:-14px 0 24px}
   .founder{display:flex;gap:16px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:22px;max-width:760px}
@@ -148,8 +245,9 @@
       <p class="benefit">Win more of the jobs you already quote.</p>
       <div class="cta">
         <a data-goatcounter-click="reserve-1usd-1" class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
-        <a data-goatcounter-click="early-access-1" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%20My%20trade%3A%20">Not ready? Get early access free</a>
+        <a data-goatcounter-click="early-access-1" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Not ready? Get early access free</a>
       </div>
+      <p class="paynote">Add your business name in the PayPal note so I can save your spot.</p>
       <p class="trust">🔒 Paid securely via PayPal · refundable on request · no card stored by us</p>
       <p class="fine">$1 is fully refundable until your first monthly payment. It locks in $19/month for as long as you stay subscribed (normally $29).</p>
     </div>
@@ -211,11 +309,11 @@
     <div class="cmp-wrap">
     <table class="cmp">
       <tr><th></th><th>Big field-service suites</th><th>Basic invoice apps</th><th>SayTheQuote</th></tr>
-      <tr><td>Quote by voice, from your own price list</td><td data-label="Big suites">Typing, or extra cost</td><td data-label="Invoice apps">Typing</td><td data-label="SayTheQuote" class="us">Yes. AI never invents a price</td></tr>
+      <tr><td>Quote by voice, from your own price list</td><td data-label="Big suites">Some offer AI quoting; price lists and limits vary</td><td data-label="Invoice apps">Mostly typing; some now offer AI drafts</td><td data-label="SayTheQuote" class="us">Yes. AI never invents a price</td></tr>
       <tr><td>Automatic follow-up on quotes that go quiet</td><td data-label="Big suites">Often on higher plans only</td><td data-label="Invoice apps">Usually no</td><td data-label="SayTheQuote" class="us">Included (by email at launch)</td></tr>
       <tr><td>Customer accepts and pays from one link</td><td data-label="Big suites">Yes</td><td data-label="Invoice apps">Sometimes</td><td data-label="SayTheQuote" class="us">Yes</td></tr>
       <tr><td>Built for 1–3 person shops</td><td data-label="Big suites">Lots of features you won't use</td><td data-label="Invoice apps">Yes</td><td data-label="SayTheQuote" class="us">Yes</td></tr>
-      <tr><td>Price for one person</td><td data-label="Big suites">Often $50–$150+/month</td><td data-label="Invoice apps">$10–$45/month</td><td data-label="SayTheQuote" class="us">$29/month flat ($19 for founders)</td></tr>
+      <tr><td>Price for one person</td><td data-label="Big suites">About $40–$150+/month</td><td data-label="Invoice apps">About $8–$45/month</td><td data-label="SayTheQuote" class="us">$29/month flat ($19 for founders)</td></tr>
     </table>
     </div>
     <p class="fine">Typical ranges from public pricing pages, December 2026. Features differ by product and plan.</p>
@@ -237,6 +335,7 @@
           <li>Direct line to the founder for feature requests</li>
         </ul>
         <a data-goatcounter-click="reserve-1usd-2" class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve for $1</a>
+        <p class="paynote">Add your business name in the PayPal note so I can save your spot.</p>
       </div>
       <div class="plan">
         <div class="tag">Regular · after launch</div>
@@ -284,8 +383,9 @@
     <p class="sub" style="margin:0 auto 24px">Reserve yours for $1. Fully refundable before your first monthly payment.</p>
     <div class="cta">
       <a data-goatcounter-click="reserve-1usd-3" class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
-      <a data-goatcounter-click="early-access-2" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%20My%20trade%3A%20">Get early access free</a>
+      <a data-goatcounter-click="early-access-2" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Get early access free</a>
     </div>
+    <p class="paynote">Add your business name in the PayPal note so I can save your spot.</p>
   </div>
 </section>
 
