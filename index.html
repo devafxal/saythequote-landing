@@ -186,6 +186,23 @@
     .cmp td.us{background:#fff7f1;border-radius:8px;padding:8px 10px;margin-top:6px}
   }
   .nav-cta{background:var(--brand);color:#fff!important;padding:8px 14px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none}
+
+  dialog.rsv{border:0;border-radius:16px;padding:0;width:min(92vw,440px);box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
+  dialog.rsv::backdrop{background:rgba(27,31,36,.55)}
+  .rsv form{padding:26px 24px 22px}
+  .rsv h3{margin:0 0 4px;font-size:21px}
+  .rsv .sub2{margin:0 0 16px;color:var(--muted);font-size:14px}
+  .rsv label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+  .rsv input[type=email],.rsv input[type=text],.rsv select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .rsv input:focus,.rsv select:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+  .rsv .chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--muted);margin-top:14px}
+  .rsv .chk input{margin-top:2px;accent-color:var(--brand)}
+  .rsv .next{list-style:none;padding:12px 14px;margin:16px 0 0;background:var(--soft);border-radius:10px;font-size:13px;line-height:1.7}
+  .rsv .next li:before{content:"✓ ";color:var(--ok);font-weight:700}
+  .rsv .go{width:100%;margin-top:16px;border:0;cursor:pointer;font-size:16px}
+  .rsv .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:24px;line-height:1;color:var(--muted);cursor:pointer;padding:6px}
+  .rsv .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .rsv .small{font-size:12px;color:var(--muted);margin:10px 0 0;text-align:center}
   .paynote{font-size:13px;color:var(--muted);margin:8px 0 0}
   .trust{font-size:13px;color:var(--muted);margin-top:10px}
   .benefit{font-weight:700;color:var(--ink);font-size:19px;margin:-14px 0 24px}
@@ -244,10 +261,10 @@
       <p class="lead">Describe the job like you'd tell a buddy. SayTheQuote turns it into a clean, itemized quote using <strong>your own prices, never AI guesses</strong>. Your customer accepts and pays from one link, and if they go quiet, <strong>it follows up for you</strong>.</p>
       <p class="benefit">Win more of the jobs you already quote.</p>
       <div class="cta">
-        <a data-goatcounter-click="reserve-1usd-1" class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
+        <a data-goatcounter-click="reserve-1usd-1" data-btn="reserve-1" class="btn btn-primary js-reserve" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
         <a data-goatcounter-click="early-access-1" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Not ready? Get early access free</a>
       </div>
-      <p class="paynote">Add your business name in the PayPal note so I can save your spot.</p>
+      <p class="paynote">30 seconds: your email and business, then PayPal. I confirm your spot by email within 24 hours.</p>
       <p class="trust">🔒 Paid securely via PayPal · refundable on request · no card stored by us</p>
       <p class="fine">$1 is fully refundable until your first monthly payment. It locks in $19/month for as long as you stay subscribed (normally $29).</p>
     </div>
@@ -334,8 +351,8 @@
           <li>Reserve now for $1 (refundable)</li>
           <li>Direct line to the founder for feature requests</li>
         </ul>
-        <a data-goatcounter-click="reserve-1usd-2" class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve for $1</a>
-        <p class="paynote">Add your business name in the PayPal note so I can save your spot.</p>
+        <a data-goatcounter-click="reserve-1usd-2" data-btn="reserve-2" class="btn btn-primary js-reserve" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve for $1</a>
+        <p class="paynote">30 seconds: your email and business, then PayPal. I confirm your spot by email within 24 hours.</p>
       </div>
       <div class="plan">
         <div class="tag">Regular · after launch</div>
@@ -382,10 +399,10 @@
     <h2>50 founder spots at $19/month, for good</h2>
     <p class="sub" style="margin:0 auto 24px">Reserve yours for $1. Fully refundable before your first monthly payment.</p>
     <div class="cta">
-      <a data-goatcounter-click="reserve-1usd-3" class="btn btn-primary" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
+      <a data-goatcounter-click="reserve-1usd-3" data-btn="reserve-3" class="btn btn-primary js-reserve" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
       <a data-goatcounter-click="early-access-2" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Get early access free</a>
     </div>
-    <p class="paynote">Add your business name in the PayPal note so I can save your spot.</p>
+    <p class="paynote">30 seconds: your email and business, then PayPal. I confirm your spot by email within 24 hours.</p>
   </div>
 </section>
 
@@ -396,5 +413,62 @@
   </div>
 </footer>
 
+
+<dialog class="rsv" id="rsv" aria-labelledby="rsv-title">
+  <form id="rsv-form" method="dialog" novalidate>
+    <button type="button" class="x" aria-label="Close" data-close>&times;</button>
+    <h3 id="rsv-title">Reserve your founder spot</h3>
+    <p class="sub2">$19/month for as long as you stay (normally $29). $1 today, refundable.</p>
+    <label for="rsv-email">Email</label>
+    <input id="rsv-email" name="email" type="email" autocomplete="email" required placeholder="you@yourbusiness.com">
+    <label for="rsv-biz">Business name</label>
+    <input id="rsv-biz" name="business" type="text" autocomplete="organization" required maxlength="120" placeholder="e.g. Smith Painting">
+    <label for="rsv-trade">Trade</label>
+    <select id="rsv-trade" name="trade" required>
+      <option value="">Choose one</option><option>Painting</option><option>Handyman</option><option>Plumbing</option><option>HVAC</option><option>Other</option>
+    </select>
+    <div class="hp" aria-hidden="true"><label for="rsv-web">Website</label><input id="rsv-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <label class="chk"><input type="checkbox" name="consent" value="yes"> Email me launch updates too. Unsubscribe any time.</label>
+    <ul class="next">
+      <li>Next: pay $1 on PayPal (secure, we never see your card)</li>
+      <li>I email you within 24 hours to confirm your spot</li>
+      <li>Want your $1 back? Just reply to that email</li>
+    </ul>
+    <button type="submit" class="btn btn-primary go">Continue to PayPal – $1</button>
+    <p class="small">By continuing you agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+  </form>
+</dialog>
+<script>
+(function(){
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbynCmFCNVjXrDkdkmsaH4qPvjri6E7YnHqrmo_piBjkVQQpbPCzFChBucqvmD0pWZV8/exec";
+  var PAYPAL = "https://paypal.me/saythequote/1USD";
+  var dlg = document.getElementById('rsv');
+  if (!dlg || typeof dlg.showModal !== 'function') return; // old browsers: buttons go straight to PayPal
+  var form = document.getElementById('rsv-form'), btnName = '';
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  document.querySelectorAll('.js-reserve').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault(); btnName = a.getAttribute('data-btn') || '';
+      dlg.showModal(); setTimeout(function(){ document.getElementById('rsv-email').focus(); }, 30);
+    });
+  });
+  dlg.querySelector('[data-close]').addEventListener('click', function(){ dlg.close(); });
+  dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    var d = new URLSearchParams();
+    d.set('email', form.email.value.trim()); d.set('business', form.business.value.trim());
+    d.set('trade', form.trade.value); d.set('consent', form.consent.checked ? 'yes' : 'no');
+    d.set('website', form.website.value); d.set('ref', ref); d.set('button', btnName);
+    try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: 'reserve-form-submit', title: 'Reserve form submitted', event: true}); } catch(_){}
+    var go = function(){ window.location.href = PAYPAL; };
+    try {
+      fetch(ENDPOINT, {method: 'POST', mode: 'no-cors', keepalive: true, body: d}).then(go, go);
+      setTimeout(go, 2500); // never block the payment
+    } catch(_) { go(); }
+  });
+})();
+</script>
 </body>
 </html>
