@@ -241,6 +241,11 @@
   .rsv .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:24px;line-height:1;color:var(--muted);cursor:pointer;padding:6px}
   .rsv .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
   .rsv .small{font-size:12px;color:var(--muted);margin:10px 0 0;text-align:center}
+  .rsv .opt{font-weight:400;color:var(--muted)}
+  .rsv .done{padding:30px 24px 24px;text-align:center}
+  .rsv .done p{color:var(--muted);font-size:15px;margin:8px 0 0}
+  .rsv .done .go{display:block;text-decoration:none;text-align:center}
+  .rsv .err{color:#b42318;font-size:13px;margin:10px 0 0}
   .paynote{font-size:13px;color:var(--muted);margin:8px 0 0}
   .trust{font-size:13px;color:var(--muted);margin-top:10px}
   .benefit{font-weight:700;color:var(--ink);font-size:19px;margin:-14px 0 24px}
@@ -303,7 +308,7 @@
       <p class="benefit">Every quote out fast, and followed up.</p>
       <div class="cta">
         <a data-goatcounter-click="reserve-1usd-1" data-btn="reserve-1" class="btn btn-primary js-reserve" aria-haspopup="dialog" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
-        <a data-goatcounter-click="early-access-1" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Not ready? Get early access free</a>
+        <a data-goatcounter-click="early-access-1" data-btn="early-1" class="btn btn-ghost js-early" aria-haspopup="dialog" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Not ready? Get early access free</a>
       </div>
       <p class="paynote">30 seconds: your email and business, then PayPal. I confirm your spot by email within 24 hours.</p>
       <p class="trust"><span aria-hidden="true">🔒</span> Paid via PayPal, no card stored by us · $1 fully refundable before your first monthly payment</p>
@@ -444,7 +449,7 @@
     <p class="sub" style="margin:0 auto 24px">Reserve yours for $1. Fully refundable before your first monthly payment.</p>
     <div class="cta">
       <a data-goatcounter-click="reserve-1usd-3" data-btn="reserve-3" class="btn btn-primary js-reserve" aria-haspopup="dialog" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
-      <a data-goatcounter-click="early-access-2" class="btn btn-ghost" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Get early access free</a>
+      <a data-goatcounter-click="early-access-2" data-btn="early-2" class="btn btn-ghost js-early" aria-haspopup="dialog" href="mailto:afjal@kuviolabs.com?subject=Early%20access%20-%20SayTheQuote&amp;body=Hi%20Afjal%2C%20please%20add%20me%20to%20the%20free%20early%20access%20list.%0A%0AMy%20trade%3A%20___%0AI%20do%20quotes%20today%20with%20(paper%20%2F%20text%20%2F%20app%20name)%3A%20___">Get early access free</a>
     </div>
     <p class="paynote">30 seconds: your email and business, then PayPal. I confirm your spot by email within 24 hours.</p>
     <p class="paynote">Free early access: a 1-month free trial when we launch, no payment now.</p>
@@ -460,6 +465,70 @@
 </footer>
 
 
+<dialog class="rsv" id="ea" aria-labelledby="ea-title" aria-describedby="ea-desc">
+  <form id="ea-form" method="dialog" novalidate>
+    <button type="button" class="x" aria-label="Close" data-close>&times;</button>
+    <h3 id="ea-title">Get free early access</h3>
+    <p class="sub2" id="ea-desc">A 1-month free trial when SayTheQuote launches on January 25. No payment now.</p>
+    <label for="ea-email">Email</label>
+    <input id="ea-email" name="email" type="email" autocomplete="email" required placeholder="you@yourbusiness.com">
+    <label for="ea-trade">Trade</label>
+    <select id="ea-trade" name="trade" required>
+      <option value="">Choose one</option><option>Painting</option><option>Handyman</option><option>Plumbing</option><option>HVAC</option><option>Other</option>
+    </select>
+    <label for="ea-tool">How do you do quotes today? <span class="opt">(optional)</span></label>
+    <input id="ea-tool" name="tool" type="text" maxlength="120" placeholder="e.g. paper, a text, Joist, Jobber">
+    <div class="hp" aria-hidden="true"><label for="ea-web">Website</label><input id="ea-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <button type="submit" class="btn btn-primary go">Get early access</button>
+    <p class="err" id="ea-err" role="alert" hidden>That didn't go through. Please email <a href="mailto:afjal@kuviolabs.com">afjal@kuviolabs.com</a> and I'll add you.</p>
+    <p class="small">I'll only email you about the launch. Unsubscribe any time. <a href="privacy.html">Privacy Policy</a>.</p>
+  </form>
+  <div class="done" id="ea-done" hidden>
+    <button type="button" class="x" aria-label="Close" data-close>&times;</button>
+    <h3>You're on the list</h3>
+    <p>I'll email you before launch on January 25 with your 1-month free trial.</p>
+    <p>Want the $19/month founder price too? That needs the $1 reservation.</p>
+    <a data-goatcounter-click="reserve-1usd-ea" data-btn="reserve-ea" class="btn btn-primary js-reserve go" aria-haspopup="dialog" href="https://paypal.me/saythequote/1USD" target="_blank" rel="noopener">Reserve founder price – $1</a>
+  </div>
+</dialog>
+<script>
+(function(){
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbynCmFCNVjXrDkdkmsaH4qPvjri6E7YnHqrmo_piBjkVQQpbPCzFChBucqvmD0pWZV8/exec";
+  var dlg = document.getElementById('ea');
+  if (!dlg || typeof dlg.showModal !== 'function' || !window.fetch) return; // old browsers: buttons keep the email link
+  var form = document.getElementById('ea-form'), done = document.getElementById('ea-done'), err = document.getElementById('ea-err');
+  var btn = form.querySelector('.go'), btnName = '', busy = false;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  document.querySelectorAll('.js-early').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault(); btnName = a.getAttribute('data-btn') || '';
+      if (done.hidden === false) { done.hidden = true; form.hidden = false; form.reset(); }
+      err.hidden = true; dlg.showModal(); setTimeout(function(){ document.getElementById('ea-email').focus(); }, 30);
+    });
+  });
+  dlg.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', function(){ dlg.close(); }); });
+  done.querySelector('.js-reserve').addEventListener('click', function(){ dlg.close(); }); // the $1 form opens next
+  dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (busy || !form.reportValidity()) return;
+    busy = true; btn.disabled = true; btn.textContent = 'Sending…'; err.hidden = true;
+    var d = new URLSearchParams();
+    d.set('type', 'early'); d.set('email', form.email.value.trim()); d.set('trade', form.trade.value);
+    d.set('tool', form.tool.value.trim()); d.set('website', form.website.value); d.set('ref', ref); d.set('button', btnName);
+    var t, finish = function(ok){
+      if (!busy) return; clearTimeout(t);
+      busy = false; btn.disabled = false; btn.textContent = 'Get early access';
+      if (ok) {
+        form.hidden = true; done.hidden = false;
+        try { if (window.goatcounter && goatcounter.count) goatcounter.count({path: 'early-access-submit', title: 'Early access form submitted', event: true}); } catch(_){}
+      } else { err.hidden = false; }
+    };
+    fetch(ENDPOINT, {method: 'POST', mode: 'no-cors', keepalive: true, body: d}).then(function(){ finish(true); }, function(){ finish(false); });
+    t = setTimeout(function(){ finish(true); }, 8000); // slow server: the request keeps going, don't leave them waiting
+  });
+})();
+</script>
 <dialog class="rsv" id="rsv" aria-labelledby="rsv-title" aria-describedby="rsv-desc">
   <form id="rsv-form" method="dialog" novalidate>
     <button type="button" class="x" aria-label="Close" data-close>&times;</button>
